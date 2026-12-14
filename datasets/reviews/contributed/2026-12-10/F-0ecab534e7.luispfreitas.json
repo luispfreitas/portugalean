@@ -1,0 +1,17 @@
+{
+ "finding": "F-0ecab534e7",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Lei n.º 113/2009, artigo 4.º, n.º 2, as published in 2009, provides: 'Sem prejuízo do disposto no número anterior, mantêm-se os critérios e prazos estabelecidos na alínea a) do n.º 1 do artigo 15.º da Lei n.º 57/98... exclusivamente para efeito da interrupção prevista na parte final dessa alínea.' Lei n.º 103/2015, artigo 5.º, rewrote artigo 4.º but left n.º 2 as '2 - ...' (the 2009 wording unchanged). Lei n.º 37/2015, artigo 46.º, n.º 1, revoked Lei n.º 57/98 as a whole, but the sentence is a saving clause that keeps those old criteria and prazos alive for that specific interruption; it cites the repealed provision on purpose.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/113-2009-490258",
+  "https://diariodarepublica.pt/dr/detalhe/lei/103-2015-70086390",
+  "https://diariodarepublica.pt/dr/detalhe/lei/37-2015-67142147"
+ ]
+}

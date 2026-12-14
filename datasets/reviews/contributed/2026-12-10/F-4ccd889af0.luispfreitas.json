@@ -1,0 +1,17 @@
+{
+ "finding": "F-4ccd889af0",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 199/96, annex, artigo 3.º, n.º 1, alínea b), allows the margin scheme for goods acquired from another taxable person where that person's transmission was exempt 'ao abrigo do n.º 33 do artigo 9.º do Código do Imposto sobre o Valor Acrescentado'. Lei n.º 66-B/2012, artigo 195.º, rewrote artigo 9.º of the CIVA printing '33) (Revogada.)', and its artigo 199.º, n.º 1, revoked 'o n.º 33 do artigo 9.º' and artigo 43.º; artigo 198.º, n.º 2, only deferred that revocation to 1 April 2013 and did not keep n.º 33 available for the margin scheme. Decreto-Lei n.º 33/2025 amended artigo 3.º of the annex of Decreto-Lei n.º 199/96 but left n.º 1, alínea b), unchanged (printed '1 - [...]').",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/199-1996-226202",
+  "https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2025-912066242"
+ ]
+}

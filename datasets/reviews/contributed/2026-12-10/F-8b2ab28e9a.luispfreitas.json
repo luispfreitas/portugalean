@@ -1,0 +1,17 @@
+{
+ "finding": "F-8b2ab28e9a",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "The sentence is in the Anexo to Decreto Legislativo Regional n.º 34/2021/A, which republishes Decreto Legislativo Regional n.º 25/2016/A: artigo 82.º, n.º 6 (n.º 3 as published in 2016, renumbered by the 2021 amendment), says that on temporary loan involving dispatch or export 'aplica-se o disposto no artigo n.º 14 do Decreto Legislativo Regional n.º 3/2015/A, de 4 de fevereiro'. The 'n.º 14' is part of the designation of an article of Decreto Legislativo Regional n.º 3/2015/A, not a número of artigo 82.º; artigo 14.º of that diploma ('Exportação e expedição') exists and governs the matter. The programme read the expression as a número of its own article 82.º, which has no n.º 14.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/34-2021-174824638",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2016-75784205",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2015-66426484"
+ ]
+}
