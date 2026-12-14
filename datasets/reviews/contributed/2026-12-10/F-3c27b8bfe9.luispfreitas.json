@@ -1,0 +1,18 @@
+{
+ "finding": "F-3c27b8bfe9",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 15/1993, artigo 51.º, n.º 1, as rectified by Declaração de Retificação n.º 20/93, cites 'o n.º 2 do artigo 1.º do mesmo Código' (Código de Processo Penal). Lei n.º 2/2023, artigo 9.º, gave artigo 1.º of the Código de Processo Penal new wording: the definitions are now in n.º 1, alíneas i) to m), and the former n.º 2 no longer exists; the republication in the annex confirms this. No transitional or redirecting clause keeps references to the former n.º 2 alive, and Decreto-Lei n.º 15/1993, artigo 51.º, n.º 1, has not been amended.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1993-585178",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/20-1993-551823",
+  "https://diariodarepublica.pt/dr/detalhe/lei/2-2023-206158533",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-1987-662562"
+ ]
+}

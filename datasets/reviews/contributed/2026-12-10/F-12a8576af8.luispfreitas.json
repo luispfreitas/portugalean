@@ -1,0 +1,16 @@
+{
+ "finding": "F-12a8576af8",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 115/2023, artigo 5.º, gave Lei n.º 70/2013, artigo 2.º, n.º 2, new wording: 'A presente lei aplica-se apenas aos contratos de trabalho celebrados após a sua entrada em vigor... sem prejuízo do disposto no artigo 11.º-B.' The same decree-law, artigo 9.º, revokes Lei n.º 70/2013, artigo 11.º-B, and its annex republication prints 'Artigo 11.º-B Dispensa de entregas ao Fundo de Compensação do Trabalho (Revogado.)'. No transitional rule keeps or redirects that article; the reference in n.º 2 of artigo 2.º points to a revoked provision.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/70-2013-499547",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2023-261867080"
+ ]
+}
